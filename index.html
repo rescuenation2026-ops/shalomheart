@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shalom Heart – Turn every sale into help</title>
+<title>Shalom Heart – Help Lasana bring water to 336 people</title>
 <meta name="description" content="Shalom Heart: businesses invite every customer to give at checkout. Real projects, real photos, 97 percent to the projects.">
 <style>
 :root{--a:#1f4f8a;--ink:#1b1a18;--mut:#5c5852;--bg:#fffdf9;--s:#f5f0e8;--line:#e3ddd2}
@@ -8,7 +8,7 @@
 img,video{max-width:100%;display:block}a{color:var(--a)}.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
 .sans{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 .draft{background:#111;color:#fff;text-align:center;padding:7px 14px;font:13px/1.4 system-ui,sans-serif}
-.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;background:#222 url(tower.jpg) center 30%/cover}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;background:#222 url(drilling.jpg) center 25%/cover}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.85) 100%)}
 .hero .wrap{position:relative;padding-bottom:64px;text-shadow:0 2px 14px rgba(0,0,0,.55)}.kicker{font:600 14px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
 h1{font-size:clamp(38px,6.4vw,74px);line-height:1.04;margin:12px 0 16px;max-width:15ch}
@@ -30,6 +30,11 @@ section{padding:76px 0}h2{font-size:clamp(28px,4vw,44px);line-height:1.12;margin
 form{display:grid;gap:12px;max-width:560px}label{font:600 15px system-ui,sans-serif}input{width:100%;font:17px system-ui,sans-serif;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
 .check{display:flex;gap:10px;align-items:flex-start;font:15px system-ui,sans-serif}.check input{width:auto;margin-top:4px}#msg{font:15px system-ui,sans-serif;min-height:1.4em}
 mark{background:#ffe58a;color:#1b1a18;padding:0 4px;border-radius:3px}.legal{font:14px/1.65 system-ui,sans-serif;color:var(--mut)}.legal h3{color:var(--ink);font-size:16px;margin:20px 0 4px}
+.goal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:26px 0 34px}.goal div{background:var(--s);border-radius:16px;padding:20px}.big{display:block;font:800 clamp(34px,5vw,48px)/1.05 system-ui,sans-serif;color:var(--a)}.goal span{font:15px system-ui,sans-serif;color:var(--mut)}
+.track{list-style:none;padding:0;margin:0;display:grid;gap:0}.track li{display:flex;gap:16px;align-items:flex-start;padding:0 0 22px;position:relative}.track li:not(:last-child)::before{content:"";position:absolute;left:19px;top:40px;bottom:2px;width:3px;background:var(--line)}.track li.done:not(:last-child)::before{background:var(--a)}
+.dot{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 16px system-ui,sans-serif;background:#fff;border:3px solid var(--line);color:var(--mut)}.done .dot{background:var(--a);border-color:var(--a);color:#fff}.now .dot{border-color:var(--a);color:var(--a);box-shadow:0 0 0 6px color-mix(in srgb,var(--a) 18%,transparent)}
+.track b{display:block;font:700 19px system-ui,sans-serif;margin-top:7px}.track small{font:15px system-ui,sans-serif;color:var(--mut)}.now small{color:var(--a);font-weight:600}
+.sticky{display:none}@media(max-width:760px){.sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}footer{padding-bottom:100px}.goal{grid-template-columns:repeat(3,1fr);gap:8px}.goal div{padding:12px 10px}.big{font-size:24px}.goal span{font-size:12.5px;line-height:1.3;display:block;margin-top:4px}}
 footer{padding:30px 0 60px;font:14px system-ui,sans-serif;color:var(--mut);border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
@@ -37,59 +42,57 @@ footer{padding:30px 0 60px;font:14px system-ui,sans-serif;color:var(--mut);borde
 
 <header class="hero"><div class="wrap">
   <div class="kicker">✡ Shalom Heart · for businesses</div>
-  <h1>Every sale can bring clean water.</h1>
-  <p>Jews giving for Jews in need. Invite every customer at your checkout to give a little. Together it becomes a water tower.</p>
-  <a class="btn" href="#partner">Get your donation link</a><a class="btn ghost" href="#proof">See the building site</a>
+  <h1>This is Lasana Keita.</h1>
+  <p>He is drilling for clean water in Nigeria. 336 people are waiting for it. Your customers can help him finish.</p>
+  <a class="btn" href="#partner">Get your donation link</a><a class="btn ghost" href="#track">Follow the project</a>
 </div></header>
 
-<section id="proof"><div class="wrap two">
-  <div>
-    <div class="kicker sans" style="color:var(--a)">Real project · real photos</div>
-    <h2>This is where your customers' money goes.</h2>
-    <p class="lead">A water tower in Nigeria, built with a local team. The well is drilled, the tower stands, the tanks are mounted. Next comes the pipe work.</p>
-    <p>No glossy agency pictures. Every photo on this page comes straight from the building site.</p>
-  </div>
-  <div><div class="photo"><img src="drilling.jpg" alt="A member of the local team stands next to the blue drilling rig on the building site" loading="lazy" width="810" height="1080"></div>
-  <p class="cap">Drilling the well. Photo from the building site.</p></div>
+<section id="track"><div class="wrap">
+  <div class="kicker sans" style="color:var(--a)">Track the water · like a parcel</div>
+  <h2>Where the project stands today</h2>
+  <div class="goal"><div><b class="big">€8,000</b><span>still needed until the water flows</span></div><div><b class="big">336</b><span>people will get clean water</span></div><div><b class="big">≈ €24</b><span>finishes the job for one person</span></div></div>
+  <ol class="track">
+    <li class="done"><span class="dot">✓</span><div><b>Well drilled</b><small>Photo and video from the site</small></div></li>
+    <li class="done"><span class="dot">✓</span><div><b>Tower and tanks stand</b><small>Photo from the site</small></div></li>
+    <li class="now"><span class="dot">3</span><div><b>Pipes and taps</b><small>€8,000 to go – this is where your customers help</small></div></li>
+    <li><span class="dot">4</span><div><b>Water flows</b><small>Photos go to every partner</small></div></li>
+  </ol>
 </div></section>
 
 <section class="band"><div class="wrap two">
-  <div><div class="photo" style="max-width:360px;margin:0 auto"><video src="site.mp4" poster="site-poster.jpg" controls playsinline preload="none" width="360" height="640"></video></div>
-  <p class="cap" style="text-align:center">The team drilling. Video from the building site, 1 minute.</p></div>
+  <div><div class="photo"><img src="tower.jpg" alt="Red steel water tower with two black water tanks on top, red earth in front" loading="lazy" width="810" height="1080"></div>
+  <p class="cap">The water tower in Nigeria. Photo from the site.</p></div>
   <div>
-    <h2>One minute that shows what one euro does.</h2>
-    <p class="lead">Men lift the drill pipes by hand into the red earth, metre by metre, until they reach water.</p>
-    <p>When your customer rounds up their bill, this is what they pay for.</p>
+    <h2>Lasana's village is one step away.</h2>
+    <p class="lead">The tower stands. What is missing are the pipes and taps that bring the water to 336 people.</p>
+    <p>No agency pictures. Every photo and the video on this page come straight from Lasana's building site.</p>
+    <div class="photo" style="max-width:300px;margin-top:22px"><video src="site.mp4" poster="site-poster.jpg" controls playsinline preload="none" width="360" height="640"></video></div>
+    <p class="cap">Lasana's team drilling the well. 1 minute.</p>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <h2>How it works for your business</h2>
-  <p class="lead">Three steps. Ten minutes. No cost to your business.</p>
+  <h2>Three steps for your business</h2>
+  <p class="lead">Ten minutes. No cost to your business.</p>
   <div class="steps">
-    <div class="step"><div class="num">1</div><h3>Register</h3><p>Leave your details below. We set up your personal donation link and QR code.</p></div>
-    <div class="step"><div class="num">2</div><h3>Show it</h3><p>Put the QR code at your till, on your receipts and in your online checkout.</p></div>
-    <div class="step"><div class="num">3</div><h3>Ask every customer</h3><p>One short sentence at the till. Every customer, every time. You see the total your customers gave.</p></div>
+    <div class="step"><div class="num">1</div><h3>Register</h3><p>Leave your details below. You get your own donation link and QR code.</p></div>
+    <div class="step"><div class="num">2</div><h3>Show it</h3><p>QR code at your till, on receipts and in your online checkout.</p></div>
+    <div class="step"><div class="num">3</div><h3>Ask every customer</h3><p>One short sentence. You see what your customers gave and get photos when the water flows.</p></div>
   </div>
 </div></section>
 
-<section class="band"><div class="wrap two">
-  <div>
-    <h2>The sentence for your team</h2>
-    <p class="quote">“Would you like to round up for clean water? It goes to a water tower in Nigeria.”</p>
-    <p>Most customers only need to be asked. Offer simple amounts:</p>
-    <div class="round"><span>Round up</span><span>€1</span><span>€2</span><span>€5</span></div>
-    <p style="font-size:16px;color:var(--mut)">A no is fine. Ask kindly, never push.</p>
-  </div>
-  <div><div class="photo"><img src="tower.jpg" alt="Red steel water tower with two black water tanks on top, building site with red earth in front" loading="lazy" width="810" height="1080"></div>
-  <p class="cap">The water tower with both tanks mounted.</p></div>
+<section class="band"><div class="wrap">
+  <h2>The sentence for your team</h2>
+  <p class="quote">“Would you like to round up for clean water? It helps Lasana bring water to 336 people in Nigeria.”</p>
+  <div class="round"><span>Round up</span><span>€1</span><span>€2</span><span>€5</span></div>
+  <p style="font-size:16px;color:var(--mut)">Most people only need to be asked. A no is fine. Ask kindly, never push.</p>
 </div></section>
 
 <section id="projects"><div class="wrap">
   <h2>Our projects</h2>
-  <p class="lead">Each project shows its honest status. We only show photos of what is really being built.</p>
+  <p class="lead">Each project shows its honest status. Photos only of what is really being built.</p>
   <div class="proj">
-    <div class="card"><img src="tower.jpg" alt="The water tower in Nigeria" loading="lazy" style="aspect-ratio:4/3;object-fit:cover;width:100%"><div class="body"><span class="tag">In progress</span><h3>Water tower, Nigeria</h3><p style="margin:6px 0 0;font-size:16px;color:var(--mut)">Well drilled, tower and tanks in place. People served and cost: <mark>to be added</mark></p></div></div>
+    <div class="card"><img src="drilling.jpg" alt="Lasana Keita next to the drilling rig" loading="lazy" style="aspect-ratio:4/3;object-fit:cover;width:100%"><div class="body"><span class="tag">In progress</span><h3>Water tower, Nigeria</h3><p style="margin:6px 0 0;font-size:16px;color:var(--mut)">Led by Lasana Keita · 336 people · €8,000 to go</p></div></div>
     <div class="card"><div class="ph">Photos follow when construction starts</div><div class="body"><span class="tag plan">To be announced</span><h3>Next project in Israel</h3></div></div>
   </div>
 </div></section>
@@ -128,6 +131,7 @@ footer{padding:30px 0 60px;font:14px system-ui,sans-serif;color:var(--mut);borde
 </div></section>
 <footer><div class="wrap">Shalom Heart · <a href="#terms">Terms</a> · <a href="#privacy">Privacy</a> · <a href="#imprint">Legal notice</a></div></footer>
 
+<a class="btn sticky" href="#partner">Get your donation link</a>
 <script>
 const CONTACT = "";
 document.getElementById('f').addEventListener('submit', e => {
