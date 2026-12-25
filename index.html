@@ -1,80 +1,143 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shalom Heart – Jews giving for Jews in need.</title>
-<meta name="claude:search" content="Shalom Heart is a draft donation page of a faith-based giving project. It explains where gifts go, shows the first project, a water tower in Nigeria, and states the 3 percent fee and that the operator is a company, not a charity. Donations are not open yet. One-page layout with amount buttons.">
+<title>Shalom Heart – Turn every sale into help</title>
+<meta name="description" content="Shalom Heart: businesses invite every customer to give at checkout. Real projects, real photos, 97 percent to the projects.">
 <style>
-:root{--a:#1f4f8a;--s:#e8eef7;--ink:#1c1b19;--mut:#5d5a55;--bg:#fffdf9;--line:#e4dfd6}
-@media (prefers-color-scheme:dark){:root{--ink:#f2efe9;--mut:#b9b4ab;--bg:#161513;--s:#22201d;--line:#34312c}}
-*{box-sizing:border-box}body{margin:0;font:17px/1.6 Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg)}
-.wrap{max-width:860px;margin:0 auto;padding:0 22px}h1{font-size:clamp(34px,6vw,54px);line-height:1.1;margin:18px 0 14px}
-h2{font-size:26px;margin:0 0 10px}p{margin:0 0 14px}.mut{color:var(--mut)}a{color:var(--a)}
-.draft{background:var(--ink);color:var(--bg);text-align:center;padding:8px 16px;font:14px/1.4 system-ui,sans-serif}
-.btn{font:600 16px system-ui,sans-serif;padding:12px 18px;border-radius:10px;border:2px solid var(--a);background:transparent;color:var(--a);cursor:pointer}
-.btn.on,.btn.go{background:var(--a);color:#fff}.btn.go{width:100%;padding:16px;font-size:18px;margin-top:14px}.btn[disabled]{opacity:.55;cursor:not-allowed}
-section{padding:44px 0;border-top:1px solid var(--line)}.card{background:var(--s);border-radius:16px;padding:24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.ph{border:2px dashed var(--line);border-radius:14px;min-height:220px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:var(--mut);font:14px system-ui,sans-serif}
-mark{background:#ffe58a;color:#1c1b19;padding:0 4px;border-radius:3px}table{width:100%;border-collapse:collapse;font:15px system-ui,sans-serif}td{padding:8px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}
-footer{padding:30px 0 60px;font:14px/1.6 system-ui,sans-serif;color:var(--mut)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--a:#1f4f8a;--ink:#1b1a18;--mut:#5c5852;--bg:#fffdf9;--s:#f5f0e8;--line:#e3ddd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:18px/1.6 Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg)}
+img,video{max-width:100%;display:block}a{color:var(--a)}.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.sans{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.draft{background:#111;color:#fff;text-align:center;padding:7px 14px;font:13px/1.4 system-ui,sans-serif}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;background:#222 url(tower.jpg) center 30%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.85) 100%)}
+.hero .wrap{position:relative;padding-bottom:64px;text-shadow:0 2px 14px rgba(0,0,0,.55)}.kicker{font:600 14px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+h1{font-size:clamp(38px,6.4vw,74px);line-height:1.04;margin:12px 0 16px;max-width:15ch}
+.hero p{font-size:clamp(18px,2.2vw,23px);max-width:34ch;margin:0 0 26px}
+.btn{display:inline-block;font:700 17px system-ui,sans-serif;padding:15px 24px;border-radius:12px;background:var(--a);color:#fff;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;border:2px solid currentColor;color:inherit;margin-left:10px}
+section{padding:76px 0}h2{font-size:clamp(28px,4vw,44px);line-height:1.12;margin:0 0 16px}.lead{font-size:21px;color:var(--mut);max-width:40ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}@media(max-width:760px){.two{grid-template-columns:1fr}.btn.ghost{margin:10px 0 0}}
+.photo{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.18)}.cap{font:14px system-ui,sans-serif;color:var(--mut);margin-top:10px}
+.band{background:var(--s)}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:30px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}.num{font:800 15px system-ui,sans-serif;color:#fff;background:var(--a);width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.step h3{margin:0 0 8px;font-size:21px}.step p{margin:0;color:var(--mut);font-size:16px}
+.quote{font-size:clamp(24px,3.4vw,36px);line-height:1.25;border-left:6px solid var(--a);padding:6px 0 6px 22px;margin:26px 0}
+.round{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.round span{font:700 16px system-ui,sans-serif;padding:10px 16px;border-radius:999px;border:2px solid var(--a);color:var(--a)}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card .body{padding:20px}.card h3{margin:0 0 6px;font-size:21px}.tag{display:inline-block;font:700 12px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e8f3ec;color:#1d6b4c}.tag.plan{background:#f1ede6;color:#6b6257}
+.ph{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#f3eee6,#f3eee6 12px,#ece6dc 12px,#ece6dc 24px);display:flex;align-items:center;justify-content:center;font:14px system-ui,sans-serif;color:#8a8276;text-align:center;padding:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:26px}.fact{border-top:3px solid var(--a);padding-top:12px}.fact b{display:block;font:700 17px system-ui,sans-serif;margin-bottom:4px}.fact span{color:var(--mut);font-size:16px}
+form{display:grid;gap:12px;max-width:560px}label{font:600 15px system-ui,sans-serif}input{width:100%;font:17px system-ui,sans-serif;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.check{display:flex;gap:10px;align-items:flex-start;font:15px system-ui,sans-serif}.check input{width:auto;margin-top:4px}#msg{font:15px system-ui,sans-serif;min-height:1.4em}
+mark{background:#ffe58a;color:#1b1a18;padding:0 4px;border-radius:3px}.legal{font:14px/1.65 system-ui,sans-serif;color:var(--mut)}.legal h3{color:var(--ink);font-size:16px;margin:20px 0 4px}
+footer{padding:30px 0 60px;font:14px system-ui,sans-serif;color:var(--mut);border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
-<div class="draft">Draft · donations are not open yet · facts marked in yellow still have to be added</div>
-<div class="wrap">
-<header style="padding:46px 0 34px">
-  <div style="font-size:40px;color:var(--a)" aria-hidden="true">✡</div>
-  <h1>Jews giving for Jews in need.</h1>
-  <p style="font-size:20px" class="mut">Your gift goes to practical help for Jewish communities in Israel: care, food and shelter.</p>
-  <p><a class="btn on" href="#give" style="text-decoration:none;display:inline-block">Give now</a></p>
-</header>
+<div class="draft">Preview · donations open soon · items marked in yellow are still being added</div>
 
-<section id="project"><h2>Our first project: a water tower in Nigeria</h2>
-  <p>A water tower gives a whole neighbourhood clean water every day. It is being built together with a local partner on site.</p>
-  <div class="grid">
-    <div class="ph">Photo of the building site<br>(real photo, added by the operator)</div>
-    <div class="card"><table>
-      <tr><td>Place</td><td><mark>to be added</mark></td></tr>
-      <tr><td>People served</td><td><mark>to be added</mark></td></tr>
-      <tr><td>Total cost</td><td><mark>to be added</mark></td></tr>
-      <tr><td>Status</td><td><mark>to be added</mark></td></tr>
-    </table></div>
+<header class="hero"><div class="wrap">
+  <div class="kicker">✡ Shalom Heart · for businesses</div>
+  <h1>Every sale can bring clean water.</h1>
+  <p>Jews giving for Jews in need. Invite every customer at your checkout to give a little. Together it becomes a water tower.</p>
+  <a class="btn" href="#partner">Get your donation link</a><a class="btn ghost" href="#proof">See the building site</a>
+</div></header>
+
+<section id="proof"><div class="wrap two">
+  <div>
+    <div class="kicker sans" style="color:var(--a)">Real project · real photos</div>
+    <h2>This is where your customers' money goes.</h2>
+    <p class="lead">A water tower in Nigeria, built with a local team. The well is drilled, the tower stands, the tanks are mounted. Next comes the pipe work.</p>
+    <p>No glossy agency pictures. Every photo on this page comes straight from the building site.</p>
   </div>
-</section>
+  <div><div class="photo"><img src="drilling.jpg" alt="A member of the local team stands next to the blue drilling rig on the building site" loading="lazy" width="810" height="1080"></div>
+  <p class="cap">Drilling the well. Photo from the building site.</p></div>
+</div></section>
 
-<section id="give"><h2>Your gift</h2>
-  <div class="card">
-    <div style="display:flex;gap:10px;flex-wrap:wrap" id="amounts">
-      <button class="btn" data-v="10">$10</button><button class="btn on" data-v="25">$25</button><button class="btn" data-v="50">$50</button><button class="btn" data-v="100">$100</button>
-    </div>
-    <table style="margin-top:16px">
-      <tr><td>Your gift</td><td id="g">$25.00</td></tr>
-      <tr><td>Goes to projects (97 %)</td><td id="p">$24.25</td></tr>
-      <tr><td>Kept by the operator for running costs (3 %)</td><td id="f">$0.75</td></tr>
-    </table>
-    <button class="btn go" disabled>Donations open soon</button>
-    <p class="mut" style="font:14px system-ui,sans-serif;margin:12px 0 0">The payment provider's own fee is charged separately and is shown before you pay.</p>
+<section class="band"><div class="wrap two">
+  <div><div class="photo" style="max-width:360px;margin:0 auto"><video src="site.mp4" poster="site-poster.jpg" controls playsinline preload="none" width="360" height="640"></video></div>
+  <p class="cap" style="text-align:center">The team drilling. Video from the building site, 1 minute.</p></div>
+  <div>
+    <h2>One minute that shows what one euro does.</h2>
+    <p class="lead">Men lift the drill pipes by hand into the red earth, metre by metre, until they reach water.</p>
+    <p>When your customer rounds up their bill, this is what they pay for.</p>
   </div>
-</section>
+</div></section>
 
-<section id="honest"><h2>What you should know before you give</h2>
-  <div class="grid">
-    <div class="card"><strong>Who we are.</strong><p>Shalom Heart is run by Rosenthal Inc. Limited. That is a company, not a registered charity.</p></div>
-    <div class="card"><strong>No tax receipt.</strong><p>Gifts are not tax-deductible. If you need a tax receipt, give to a registered charity instead.</p></div>
-    <div class="card"><strong>Where the money goes.</strong><p>97 % of every gift goes to the projects shown on this page, for Jewish communities in Israel. 3 % stays with the operator. Gifts are not invested.</p></div>
-    <div class="card"><strong>Proof.</strong><p>We publish what came in and what was paid out for each project. First report: <mark>date to be added</mark>.</p></div>
+<section><div class="wrap">
+  <h2>How it works for your business</h2>
+  <p class="lead">Three steps. Ten minutes. No cost to your business.</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Register</h3><p>Leave your details below. We set up your personal donation link and QR code.</p></div>
+    <div class="step"><div class="num">2</div><h3>Show it</h3><p>Put the QR code at your till, on your receipts and in your online checkout.</p></div>
+    <div class="step"><div class="num">3</div><h3>Ask every customer</h3><p>One short sentence at the till. Every customer, every time. You see the total your customers gave.</p></div>
   </div>
-</section>
+</div></section>
 
-<section id="legal" style="font:14px/1.6 system-ui,sans-serif">
-  <h2 id="terms" style="font-size:20px">Terms</h2><p><strong>Draft, not yet reviewed by a lawyer.</strong> A gift is voluntary and gives no right to goods, services or returns. We use it as described on this page. If a project cannot be carried out, the gift goes to another project of the same kind and we say so here.</p>
-  <h2 id="privacy" style="font-size:20px">Privacy</h2><p>We process your name, email and the amount in order to handle your gift and to send you a confirmation. Payments are handled by Stripe; we never see full card numbers. You can ask for access or deletion at the contact address.</p>
-  <h2 id="imprint" style="font-size:20px">Legal notice</h2><p>Shalom Heart (shalomheart.com) is operated by Rosenthal Inc. Limited.<br>Registered address: <mark>to be added by the operator</mark><br>Contact email: <mark>to be added by the operator</mark></p>
-</section>
-<footer>Shalom Heart · <a href="#terms">Terms</a> · <a href="#privacy">Privacy</a> · <a href="#imprint">Legal notice</a></footer>
-</div>
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>The sentence for your team</h2>
+    <p class="quote">“Would you like to round up for clean water? It goes to a water tower in Nigeria.”</p>
+    <p>Most customers only need to be asked. Offer simple amounts:</p>
+    <div class="round"><span>Round up</span><span>€1</span><span>€2</span><span>€5</span></div>
+    <p style="font-size:16px;color:var(--mut)">A no is fine. Ask kindly, never push.</p>
+  </div>
+  <div><div class="photo"><img src="tower.jpg" alt="Red steel water tower with two black water tanks on top, building site with red earth in front" loading="lazy" width="810" height="1080"></div>
+  <p class="cap">The water tower with both tanks mounted.</p></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Our projects</h2>
+  <p class="lead">Each project shows its honest status. We only show photos of what is really being built.</p>
+  <div class="proj">
+    <div class="card"><img src="tower.jpg" alt="The water tower in Nigeria" loading="lazy" style="aspect-ratio:4/3;object-fit:cover;width:100%"><div class="body"><span class="tag">In progress</span><h3>Water tower, Nigeria</h3><p style="margin:6px 0 0;font-size:16px;color:var(--mut)">Well drilled, tower and tanks in place. People served and cost: <mark>to be added</mark></p></div></div>
+    <div class="card"><div class="ph">Photos follow when construction starts</div><div class="body"><span class="tag plan">To be announced</span><h3>Next project in Israel</h3></div></div>
+  </div>
+</div></section>
+
+<section id="honest" class="band"><div class="wrap">
+  <h2>What your customers should know</h2>
+  <div class="facts">
+    <div class="fact"><b>97 % to the projects</b><span>3 % of every gift covers our running costs. The payment provider's own fee is shown before paying.</span></div>
+    <div class="fact"><b>Run by a company</b><span>Shalom Heart is operated by Rosenthal Inc. Limited, a company, not a registered charity.</span></div>
+    <div class="fact"><b>No tax receipt</b><span>Gifts are not tax-deductible. For a tax receipt, give to a registered charity.</span></div>
+    <div class="fact"><b>Proof for every euro</b><span>We publish what came in and what was paid out per project. First report: <mark>date to be added</mark>.</span></div>
+  </div>
+</div></section>
+
+<section id="partner"><div class="wrap two">
+  <div>
+    <h2>Become a partner</h2>
+    <p class="lead">Get your donation link and QR code. Free for your business.</p>
+    <p style="font-size:16px">Partners who want it get new photos from the projects by WhatsApp, so you can show your customers what their money built.</p>
+  </div>
+  <form id="f" novalidate>
+    <div><label for="biz">Business name</label><input id="biz" required></div>
+    <div><label for="who">Your name</label><input id="who" required></div>
+    <div><label for="mail">Email</label><input id="mail" type="email" required></div>
+    <div><label for="wa">WhatsApp number (optional)</label><input id="wa" type="tel" placeholder="+49 …"></div>
+    <label class="check"><input type="checkbox" id="optin"> Yes, send me project photos and updates by WhatsApp. I can stop them at any time by replying STOP.</label>
+    <button class="btn" type="submit">Request my donation link</button>
+    <div id="msg" role="status"></div>
+  </form>
+</div></section>
+
+<section class="legal" id="legal"><div class="wrap">
+  <h3 id="terms">Terms</h3><p><strong>Draft, not yet reviewed by a lawyer.</strong> A gift is voluntary and gives no right to goods, services or returns. We use it as described on this page. If a project cannot be carried out, the gift goes to another project of the same kind and we say so here. Partners pay nothing and can end the partnership at any time.</p>
+  <h3 id="privacy">Privacy</h3><p>We use partner details only to set up the donation link and, if you agreed, to send project updates by WhatsApp. Donor payments are handled by Stripe; we never see full card numbers. Ask for access or deletion at the contact address.</p>
+  <h3 id="imprint">Legal notice</h3><p>Shalom Heart (shalomheart.com) is operated by Rosenthal Inc. Limited.<br>Registered address: <mark>to be added by the operator</mark><br>Contact email: <mark>to be added by the operator</mark></p>
+</div></section>
+<footer><div class="wrap">Shalom Heart · <a href="#terms">Terms</a> · <a href="#privacy">Privacy</a> · <a href="#imprint">Legal notice</a></div></footer>
+
 <script>
-const m=v=>'$'+v.toFixed(2);
-document.getElementById('amounts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- document.querySelectorAll('#amounts .btn').forEach(x=>x.classList.toggle('on',x===b));
- const c=Math.round(+b.dataset.v*100),f=Math.round(c*3/100);
- document.getElementById('g').textContent=m(c/100);document.getElementById('f').textContent=m(f/100);document.getElementById('p').textContent=m((c-f)/100);});
+const CONTACT = "";
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim(), msg = document.getElementById('msg');
+  if (!v('biz') || !v('who') || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('mail'))) { msg.textContent = 'Please fill in business name, your name and a valid email.'; return; }
+  if (!CONTACT) { msg.textContent = 'Partner sign-up opens very soon. Please check back shortly.'; return; }
+  const body = `Business: ${v('biz')}\nName: ${v('who')}\nEmail: ${v('mail')}\nWhatsApp: ${v('wa') || '-'}\nWhatsApp updates: ${document.getElementById('optin').checked ? 'yes' : 'no'}`;
+  location.href = `mailto:${CONTACT}?subject=${encodeURIComponent('Partner request Shalom Heart')}&body=${encodeURIComponent(body)}`;
+  msg.textContent = 'Your email app opens with your request. If it does not, write to ' + CONTACT + '.';
+});
 </script>
 </body></html>
