@@ -30,6 +30,8 @@ section{padding:76px 0}h2{font-size:clamp(28px,4vw,44px);line-height:1.12;margin
 form{display:grid;gap:12px;max-width:560px}label{font:600 15px system-ui,sans-serif}input{width:100%;font:17px system-ui,sans-serif;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
 .check{display:flex;gap:10px;align-items:flex-start;font:15px system-ui,sans-serif}.check input{width:auto;margin-top:4px}#msg{font:15px system-ui,sans-serif;min-height:1.4em}
 mark{background:#ffe58a;color:#1b1a18;padding:0 4px;border-radius:3px}.legal{font:14px/1.65 system-ui,sans-serif;color:var(--mut)}.legal h3{color:var(--ink);font-size:16px;margin:20px 0 4px}
+.hverse{font-style:italic;font-size:clamp(19px,2.3vw,24px)!important;border-left:4px solid #fff;padding-left:14px}.hverse small{display:block;font:13px system-ui,sans-serif;font-style:normal;opacity:.85;margin-top:4px}
+.faith{text-align:center;padding:64px 0}.fsym{font-size:44px;color:var(--a);line-height:1;margin-bottom:10px}.faith h2{max-width:22ch;margin:6px auto 14px}
 .goal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:26px 0 34px}.goal div{background:var(--s);border-radius:16px;padding:20px}.big{display:block;font:800 clamp(34px,5vw,48px)/1.05 system-ui,sans-serif;color:var(--a)}.goal span{font:15px system-ui,sans-serif;color:var(--mut)}
 .track{list-style:none;padding:0;margin:0;display:grid;gap:0}.track li{display:flex;gap:16px;align-items:flex-start;padding:0 0 22px;position:relative}.track li:not(:last-child)::before{content:"";position:absolute;left:19px;top:40px;bottom:2px;width:3px;background:var(--line)}.track li.done:not(:last-child)::before{background:var(--a)}
 .dot{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 16px system-ui,sans-serif;background:#fff;border:3px solid var(--line);color:var(--mut)}.done .dot{background:var(--a);border-color:var(--a);color:#fff}.now .dot{border-color:var(--a);color:var(--a);box-shadow:0 0 0 6px color-mix(in srgb,var(--a) 18%,transparent)}
@@ -43,9 +45,17 @@ footer{padding:30px 0 60px;font:14px system-ui,sans-serif;color:var(--mut);borde
 <header class="hero"><div class="wrap">
   <div class="kicker">✡ Shalom Heart · for businesses</div>
   <h1>This is Lasana Keita.</h1>
+  <p class="hverse">“Ho, every one that thirsteth, come ye for water.”<small>Isaiah 55:1 (JPS Tanakh, 1917)</small></p>
   <p>He is drilling for clean water in Nigeria. 336 people are waiting for it. Your customers can help him finish.</p>
   <a class="btn" href="#partner">Get your donation link</a><a class="btn ghost" href="#track">Follow the project</a>
 </div></header>
+
+<section class="faith"><div class="wrap">
+  <div class="fsym" aria-hidden="true">✡</div>
+  <div class="kicker sans" style="color:var(--a)">Tzedakah</div>
+  <h2>Giving water is giving as your faith teaches.</h2>
+  <p class="lead" style="margin:0 auto">Tzedakah is not a favour, it is justice: giving what others need. Clean water is the most basic need there is. Your business can let every customer fulfil it.</p>
+</div></section>
 
 <section id="track"><div class="wrap">
   <div class="kicker sans" style="color:var(--a)">Track the water · like a parcel</div>
@@ -85,6 +95,7 @@ footer{padding:30px 0 60px;font:14px system-ui,sans-serif;color:var(--mut);borde
   <h2>The sentence for your team</h2>
   <p class="quote">“Would you like to round up for clean water? It helps Lasana bring water to 336 people in Nigeria.”</p>
   <div class="round"><span>Round up</span><span>€1</span><span>€2</span><span>€5</span></div>
+  <p style="font-size:18px">Thank you, and shalom.</p>
   <p style="font-size:16px;color:var(--mut)">Most people only need to be asked. A no is fine. Ask kindly, never push.</p>
 </div></section>
 
